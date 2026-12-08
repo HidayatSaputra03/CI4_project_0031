@@ -1,8 +1,8 @@
     <!-- Footer -->
     <footer class="app-footer">
         <div class="float-end d-none d-sm-inline">Tugas Pemrograman Web</div>
-        <strong>&copy; <?= date('Y') ?> <?= esc($mahasiswa['nama']) ?> (NIM <?= esc($mahasiswa['nim']) ?>).</strong>
-        Dibuat dengan CodeIgniter 4 &amp; AdminLTE.
+        <strong>&copy; <?= date('Y') ?> <?= esc($mahasiswa['nama']) ?> (<?= esc($mahasiswa['nim']) ?>).</strong>
+       
     </footer>
 </div><!-- /.app-wrapper -->
 
